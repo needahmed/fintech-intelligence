@@ -1,0 +1,17 @@
+{
+  "name": "fintech-briefing",
+  "version": "1.0.0",
+  "description": "Morning CLI that fetches fintech RSS feeds, scores with Kimi K2, and saves to Notion",
+  "type": "module",
+  "main": "briefing.js",
+  "scripts": {
+    "start": "node briefing.js",
+    "briefing": "node briefing.js",
+    "drafts": "node drafts.js"
+  },
+  "dependencies": {
+    "@notionhq/client": "^2.2.15",
+    "dotenv": "^16.4.7",
+    "rss-parser": "^3.13.0"
+  }
+}
